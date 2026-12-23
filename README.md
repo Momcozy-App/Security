@@ -67,7 +67,7 @@ The minimum security update period for the products below is **actively maintain
 | AP01 Pro    | V1.0     | Momcozy Cozy Breath Air Purifier   |
 | WN05        | V1.0     | Momcozy White Noise Machine   |
 | BM04S   | V1.0     | Momcozy baby monitor  |
-| T3   | V1.0     | Momcozy Cozylink for Wearable Digital Thermometer   |
+| T3，T3-A,T3-B,T3-C,T3-D   | V1.0     | Momcozy Cozylink for Wearable Digital Thermometer   |
 | Momcozy App | N/A      | The minimum security update period is actively maintained with security updates from 1 August 2026 to 31 August 2029. |
 
 \* *This list is constantly being updated and subject to change without notice.*
